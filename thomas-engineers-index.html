@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Engineers Limited — Mechanical, Process & Vehicle Engineering, Auckland</title>
+<meta name="description" content="Thomas Engineers Limited, Auckland: mechanical and product design, process engineering, heavy and light vehicle engineering and certification, pneumatic conveying, and disability adaptive control systems.">
+<style>
+:root{
+  --ink:#07182b; --ink2:#0b243d; --blue:#0e3a63; --cyan:#57c7e8; --line:rgba(87,199,232,.28);
+  --paper:#eef1ee; --paper2:#e2e7e1; --steel:#5b6b74; --orange:#ff5a1f; --white:#fff;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ink);color:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:var(--orange);color:#fff}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--orange);color:#fff;padding:.7rem 1rem;z-index:99;font-weight:700}
+.skip:focus{left:0}
+.wrap{width:min(1440px,100% - 3rem);margin-inline:auto}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em;font-size:.72rem}
+.eyebrow{display:flex;align-items:center;gap:.8rem;color:var(--cyan)}
+.eyebrow::before{content:"";width:2.6rem;height:1px;background:var(--orange)}
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(7,24,43,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:stretch;justify-content:space-between;min-height:72px}
+.brand{display:flex;align-items:center;gap:.9rem;text-decoration:none;padding:.7rem 0}
+.mark{width:44px;height:44px;flex:none;border:1.5px solid var(--cyan);position:relative}
+.mark::before,.mark::after{content:"";position:absolute;background:var(--orange)}
+.mark::before{left:50%;top:6px;bottom:6px;width:2px;transform:translateX(-50%)}
+.mark::after{top:12px;left:9px;right:9px;height:2px}
+.brand b{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.05}
+.brand span{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.22em;color:var(--cyan);text-transform:uppercase;margin-top:.25rem}
+nav.links{display:flex;align-items:center;gap:2rem}
+nav.links a{text-decoration:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#cfe3ee}
+nav.links a:hover{color:var(--orange)}
+.cta{display:inline-flex;align-items:center;gap:.6rem;background:var(--orange);color:#fff;text-decoration:none;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;padding:.9rem 1.3rem;border:1px solid var(--orange);transition:.2s}
+.cta:hover{background:transparent;color:var(--orange)}
+.cta.ghost{background:transparent;color:var(--paper);border-color:var(--line)}
+.cta.ghost:hover{border-color:var(--orange);color:var(--orange)}
+.nav .cta{align-self:center}
+/* HERO */
+.hero{position:relative;overflow:hidden;background:
+  linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px),
+  radial-gradient(900px 520px at 82% 8%,rgba(87,199,232,.20),transparent 60%),var(--ink);
+  background-size:72px 72px,72px 72px,auto,auto}
+.hero::after{content:"DWG. TE—001 · REV. A";position:absolute;right:1.2rem;bottom:1rem;font-family:var(--mono);font-size:.65rem;letter-spacing:.2em;color:rgba(207,227,238,.55)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;padding:4.5rem 0 3.5rem;align-items:end}
+.hero h1{font-size:clamp(3.4rem,9.5vw,9rem);line-height:.88;letter-spacing:-.035em;text-transform:uppercase;font-weight:900;margin:1.2rem 0}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:2px var(--paper)}
+.hero h1 .dot{color:var(--orange)}
+.lede{font-size:clamp(1.05rem,1.6vw,1.3rem);max-width:38rem;color:#d7e5ec}
+.lede strong{color:#fff}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+.spec{border:1px solid var(--line);background:rgba(11,36,61,.72)}
+.spec h2{font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);padding:1rem 1.2rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+.spec dl{display:grid;grid-template-columns:1fr 1fr}
+.spec div{padding:1rem 1.2rem;border-bottom:1px solid var(--line)}
+.spec div:nth-child(odd){border-right:1px solid var(--line)}
+.spec dt{font-family:var(--mono);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#9db8c6}
+.spec dd{font-weight:800;margin-top:.3rem;line-height:1.3}
+.blueprint{border-top:1px solid var(--line);padding:1.4rem 0 2.6rem}
+.blueprint figcaption{display:flex;justify-content:space-between;gap:1rem;color:#9db8c6;margin-bottom:.6rem}
+.ticker{border-block:1px solid var(--line);background:var(--orange);color:#fff;overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;padding:.65rem 0;font-family:var(--mono);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;animation:tick 34s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* SECTIONS */
+section{padding:6rem 0}
+.paper{background:var(--paper);color:var(--ink)}
+.paper .eyebrow{color:var(--blue)}
+h2.big{font-size:clamp(2.4rem,5.5vw,5rem);line-height:.95;letter-spacing:-.03em;text-transform:uppercase;font-weight:900}
+h2.big em{font-style:normal;color:var(--orange)}
+.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:4rem;align-items:start}
+.intro-grid p{font-size:1.12rem;color:#33454f;max-width:36rem}
+.intro-grid p+p{margin-top:1rem}
+.principles{border-top:2px solid var(--ink)}
+.principles li{list-style:none;display:flex;gap:1.2rem;padding:1rem 0;border-bottom:1px solid #c3ccc4;font-weight:700}
+.principles span{font-family:var(--mono);color:var(--orange);font-size:.8rem;padding-top:.2rem}
+/* DISCIPLINES */
+.disc-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3rem}
+.disc-head p{max-width:26rem;color:#b9cfdb}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:110px 1fr 1.1fr 220px;gap:2rem;padding:2.4rem 0;border-bottom:1px solid var(--line);align-items:start;transition:background .25s}
+.row:hover{background:rgba(87,199,232,.05)}
+.row .num{font-size:3.2rem;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--cyan)}
+.row h3{font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.05;text-transform:uppercase;letter-spacing:-.01em}
+.row h3 small{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.2em;color:var(--orange);margin-bottom:.7rem}
+.row p{color:#c4d7e1}
+.row ul{list-style:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.row ul li{padding:.45rem 0;border-bottom:1px dashed var(--line);color:#d7e5ec}
+.row ul li::before{content:"+ ";color:var(--orange)}
+/* PROOF / CASES */
+.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#c3ccc4;border:1px solid #c3ccc4;margin-top:3rem}
+.proof{background:var(--paper);padding:2rem}
+.proof .tag{font-family:var(--mono);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+.proof h3{font-size:1.45rem;line-height:1.12;text-transform:uppercase;margin:.8rem 0}
+.proof p{color:#43565f}
+.cases{margin-top:4rem}
+.cases table{width:100%;border-collapse:collapse;font-size:.98rem}
+.cases caption{text-align:left;font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);padding-bottom:1rem}
+.cases th,.cases td{text-align:left;padding:1rem .8rem;border-top:1px solid #b9c4ba;vertical-align:top}
+.cases th{font-family:var(--mono);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--steel)}
+.cases td:first-child{font-family:var(--mono);font-weight:700;color:var(--orange);white-space:nowrap}
+.cases td:nth-child(2){font-weight:800}
+.cases tr:hover td{background:var(--paper2)}
+/* PROCESS */
+.process{background:var(--ink2);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:3.5rem;border:1px solid var(--line)}
+.step{padding:1.8rem 1.5rem 2.4rem;border-right:1px solid var(--line);background:rgba(7,24,43,.78);position:relative}
+.step:last-child{border-right:0}
+.step .n{font-family:var(--mono);color:var(--orange);letter-spacing:.2em;font-size:.72rem}
+.step h3{font-size:1.35rem;text-transform:uppercase;margin:2.6rem 0 .7rem;line-height:1.1}
+.step p{color:#b9cfdb;font-size:.95rem}
+.step::before{content:"";position:absolute;top:-1px;left:0;height:3px;width:42%;background:var(--orange)}
+.note{margin-top:2rem;border-left:3px solid var(--orange);padding:.4rem 0 .4rem 1.2rem;color:#d7e5ec;max-width:52rem}
+/* SECTORS */
+.sectors{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:3rem}
+.sector{background:var(--ink);padding:1.8rem;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+.sector span{font-family:var(--mono);font-size:.65rem;letter-spacing:.2em;color:var(--cyan)}
+.sector h3{font-size:1.3rem;text-transform:uppercase;line-height:1.15}
+.sector p{color:#9db8c6;font-size:.92rem}
+/* CONTACT */
+.contact{background:var(--orange);color:#fff}
+.contact .eyebrow{color:#fff}.contact .eyebrow::before{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:2.5rem;align-items:start}
+.contact h2{font-size:clamp(2.6rem,6vw,5.4rem);line-height:.92;text-transform:uppercase;letter-spacing:-.03em;font-weight:900}
+.contact .direct{margin-top:2rem;display:grid;gap:.4rem;font-size:1.15rem}
+.contact .direct a{font-weight:900;text-decoration-thickness:2px;text-underline-offset:4px}
+form{background:var(--ink);padding:2rem;border:1px solid rgba(255,255,255,.35)}
+form h3{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-bottom:1.4rem}
+label{display:block;font-family:var(--mono);font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:#b9cfdb;margin:1rem 0 .4rem}
+input,select,textarea{width:100%;background:#0b243d;border:1px solid var(--line);color:#fff;padding:.85rem .9rem;font:inherit;border-radius:0}
+textarea{min-height:120px;resize:vertical}
+form button{width:100%;justify-content:center;margin-top:1.4rem;cursor:pointer;font:inherit}
+.form-note{font-size:.85rem;color:#9db8c6;margin-top:.9rem}
+footer{background:#04101e;padding:3rem 0;color:#8fa9b8;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.foot b{color:#fff;text-transform:uppercase;letter-spacing:.06em}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@media(max-width:1020px){
+  nav.links{display:none}
+  .hero-grid,.intro-grid,.contact-grid{grid-template-columns:1fr}
+  .row{grid-template-columns:70px 1fr;gap:1.2rem}
+  .row p,.row ul{grid-column:2}
+  .proof-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line)}
+  .sectors{grid-template-columns:1fr 1fr}
+  .disc-head{flex-direction:column;align-items:start}
+}
+@media(max-width:560px){
+  .wrap{width:calc(100% - 2rem)}
+  section{padding:4rem 0}
+  .spec dl{grid-template-columns:1fr}
+  .spec div:nth-child(odd){border-right:0}
+  .sectors{grid-template-columns:1fr}
+  .cases td:nth-child(3){display:none}
+  .brand b{font-size:.92rem}
+  .nav .cta{padding:.7rem .9rem;font-size:.72rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Thomas Engineers Limited — home">
+      <span class="mark" aria-hidden="true"></span>
+      <span><b>Thomas Engineers</b><span>Limited · Auckland</span></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#disciplines">Disciplines</a>
+      <a href="#capability">Capability</a>
+      <a href="#cases">Case files</a>
+      <a href="#process">Process</a>
+      <a href="#sectors">Sectors</a>
+    </nav>
+    <a class="cta" href="#contact">Start an enquiry →</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow mono">Mechanical · Process · Vehicle engineering</p>
+        <h1>Thomas<br><span class="outline">Engineers</span><span class="dot">.</span></h1>
+        <p class="lede"><strong>Progress through innovation.</strong> Innovative engineering design solutions and services — from pneumatic conveying systems and product development to transport engineering and vehicle certification.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#contact">Discuss your project →</a>
+          <a class="cta ghost" href="#disciplines">View disciplines ↓</a>
+        </div>
+      </div>
+      <aside class="spec" aria-label="Practice summary">
+        <h2><span>Practice summary</span><span>TE—001</span></h2>
+        <dl>
+          <div><dt>Based</dt><dd>Auckland, New Zealand</dd></div>
+          <div><dt>Disciplines</dt><dd>04 core lines</dd></div>
+          <div><dt>Certification</dt><dd>LVV · LT400 vehicle work</dd></div>
+          <div><dt>Methods</dt><dd>3-D modelling · FEA · testing</dd></div>
+          <div><dt>Delivery</dt><dd>Concept to commissioning</dd></div>
+          <div><dt>Contact</dt><dd>09 948 5793</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <figure class="blueprint" aria-label="Technical line drawing of a heavy vehicle chassis with a knuckle boom crane">
+      <figcaption class="mono"><span>Fig. 01 — Heavy vehicle / crane installation</span><span>Load path · Anchorage · Certification</span></figcaption>
+      <svg viewBox="0 0 1200 300" role="img" aria-labelledby="bpTitle bpDesc" fill="none" stroke="#57c7e8" stroke-width="1.6">
+        <title id="bpTitle">Blueprint outline of an 8x4 truck with knuckle boom crane</title>
+        <desc id="bpDesc">Dimensioned side elevation showing chassis, wheels, cab, deck and articulated crane.</desc>
+        <line x1="40" y1="252" x2="1160" y2="252" stroke-dasharray="10 8" opacity=".55"/>
+        <path d="M90 252 V150 H300 L355 205 H430 V252 M430 205 H1010 V252 M1010 205 L1065 150 H1120 V252" stroke="#eef1ee" stroke-width="2.4"/>
+        <path d="M120 150 V118 H285 L330 150 M150 118 V150 M230 118 V150" />
+        <rect x="455" y="168" width="520" height="37"/>
+        <path d="M455 186 H975 M540 168 V205 M700 168 V205 M860 168 V205" opacity=".7"/>
+        <path d="M610 168 L700 62 L835 92 L905 168" stroke="#ff5a1f" stroke-width="3"/>
+        <path d="M700 62 L672 168 M835 92 L800 168" stroke="#ff5a1f" opacity=".75"/>
+        <circle cx="610" cy="168" r="13" stroke="#ff5a1f"/><circle cx="700" cy="62" r="9" stroke="#ff5a1f"/><circle cx="835" cy="92" r="9" stroke="#ff5a1f"/>
+        <g fill="#07182b" stroke="#eef1ee" stroke-width="2.2">
+          <circle cx="190" cy="252" r="34"/><circle cx="520" cy="252" r="34"/><circle cx="625" cy="252" r="34"/><circle cx="900" cy="252" r="34"/>
+        </g>
+        <g stroke="#57c7e8"><circle cx="190" cy="252" r="13"/><circle cx="520" cy="252" r="13"/><circle cx="625" cy="252" r="13"/><circle cx="900" cy="252" r="13"/></g>
+        <g stroke="#57c7e8" opacity=".85">
+          <line x1="90" y1="282" x2="1120" y2="282"/><line x1="90" y1="272" x2="90" y2="292"/><line x1="1120" y1="272" x2="1120" y2="292"/>
+          <line x1="190" y1="282" x2="520" y2="282" stroke="#ff5a1f"/><line x1="520" y1="272" x2="520" y2="292"/>
+          <line x1="1140" y1="62" x2="1140" y2="252"/><line x1="1130" y1="62" x2="1150" y2="62"/>
+        </g>
+        <g fill="#9db8c6" stroke="none" font-family="ui-monospace,monospace" font-size="13" letter-spacing="2">
+          <text x="520" y="40">KNUCKLE BOOM</text><text x="92" y="102">CAB</text>
+          <text x="560" y="158">DECK / LOAD ANCHORAGE</text><text x="300" y="276">WHEELBASE</text>
+          <text x="1030" y="276">O/A LENGTH</text>
+        </g>
+        <path d="M655 48 L692 58 M150 108 L180 128 M760 148 L790 172" stroke="#ff5a1f"/>
+      </svg>
+    </figure>
+  </div>
+</div>
+
+<div class="ticker" aria-hidden="true"><div>
+  Mechanical design ✕ Product development ✕ Process engineering ✕ Pneumatic conveying ✕ Heavy vehicle certification ✕ Light vehicle / LVV ✕ Disability adaptive controls ✕ FEA &amp; physical testing ✕&nbsp;
+  Mechanical design ✕ Product development ✕ Process engineering ✕ Pneumatic conveying ✕ Heavy vehicle certification ✕ Light vehicle / LVV ✕ Disability adaptive controls ✕ FEA &amp; physical testing ✕&nbsp;
+</div></div>
+
+<!-- INTRO -->
+<section class="paper">
+  <div class="wrap intro-grid reveal">
+    <div>
+      <p class="eyebrow mono">The practice</p>
+      <h2 class="big" style="margin-top:1rem">Good engineering saves money. <em>And improves quality.</em></h2>
+    </div>
+    <div>
+      <p>With consideration, any improvement to a design, process or component can save energy, resources or labour. Thomas Engineers Limited applies that thinking across mechanical design, manufacturing processes and vehicle engineering — with full project management resources from design to delivery, to complement your existing team.</p>
+      <p>Resources include 2-D draughting, 3-D modelling, hand-sketching, electronic calculation techniques and Finite Element Analysis — backed by physical testing where calculation alone is not enough.</p>
+      <ul class="principles" style="margin-top:2rem">
+        <li><span>A</span> Form, fit and function — quantified load paths from concept stage</li>
+        <li><span>B</span> Fit-for-purpose, cost-effective outcomes that meet the requirements</li>
+        <li><span>C</span> Confidentiality is paramount on every project</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- DISCIPLINES -->
+<section id="disciplines">
+  <div class="wrap">
+    <div class="disc-head reveal">
+      <div>
+        <p class="eyebrow mono">Disciplines / 01—04</p>
+        <h2 class="big" style="margin-top:1rem">Four lines.<br>One standard.</h2>
+      </div>
+      <p>Four connected disciplines, one engineering method: define the loads, model the solution, test what matters, document it properly.</p>
+    </div>
+
+    <div class="rows">
+      <article class="row reveal">
+        <div class="num">01</div>
+        <h3><small>Design · Develop · Deliver</small>Mechanical &amp; product design</h3>
+        <p>Component and product design across heavy and light steel fabrication, automotive components, structural mechanical design and special-purpose equipment — including prototype development, jigs and fixtures, failure analysis and product testing apparatus.</p>
+        <ul><li>Steel design / fabrication</li><li>Automotive components</li><li>Prototypes &amp; tooling</li><li>Failure analysis</li><li>Test equipment</li></ul>
+      </article>
+
+      <article class="row reveal">
+        <div class="num">02</div>
+        <h3><small>Plant · Production · Conveying</small>Process engineering</h3>
+        <p>Process development and implementation for general manufacture, automotive, pharmaceutical, animal-health and pesticide production — liquid and powder dispensing, filling and assembly systems, coating lines, and dry-bulk pneumatic conveying in dense, medium and dilute phase.</p>
+        <ul><li>Pneumatic conveying</li><li>Dust &amp; fume extraction</li><li>Filling / assembly systems</li><li>Coating &amp; chemical process</li><li>Jigs &amp; fixtures</li></ul>
+      </article>
+
+      <article class="row reveal">
+        <div class="num">03</div>
+        <h3><small>Design · Modification · LT400</small>Heavy vehicle engineering</h3>
+        <p>Vehicle design and certification for heavy vehicles: chassis and wheelbase work, crane installations, seats and seatbelt anchorages, load anchorages, towbars, drawbeams, drawbars and fifth-wheel couplings — with calculation, FEA and physical evaluation of load paths.</p>
+        <ul><li>Chassis &amp; wheelbase</li><li>Crane installations</li><li>Seat / seatbelt anchorage</li><li>Load anchorage</li><li>Towing connections</li></ul>
+      </article>
+
+      <article class="row reveal">
+        <div class="num">04</div>
+        <h3><small>Special purpose · LVV certification</small>Light vehicle engineering</h3>
+        <p>Special-purpose vehicle development for motorhomes, vans, disability vehicles and all vehicle types — including disability adaptive control design, installation and certification, seat and seatbelt anchorages, structural design, and pre-purchase vehicle evaluation.</p>
+        <ul><li>Disability adaptive controls</li><li>Motorhomes &amp; vans</li><li>Seat swivel bases</li><li>LVV certification</li><li>Purchase evaluation</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CAPABILITY -->
+<section class="paper" id="capability">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow mono">Capability / proof</p>
+      <h2 class="big" style="margin-top:1rem">Certified where<br>it <em>counts.</em></h2>
+    </div>
+
+    <div class="proof-grid reveal">
+      <article class="proof">
+        <p class="tag">Vehicle certification</p>
+        <h3>LVV &amp; heavy vehicle certification work</h3>
+        <p>Thomas Breinhorst is listed as an LVV certifier for disability transportation. Modification work is designed with certification in mind from the start — space around components, recognised standards, and load paths considered before metal is cut.</p>
+      </article>
+      <article class="proof">
+        <p class="tag">Adaptive systems</p>
+        <h3>Disability adaptive controls</h3>
+        <p>Design, installation and certification of disability adaptive control systems for passenger service vehicles, vans, passenger cars and taxis — engineered around the person who will use them every day.</p>
+      </article>
+      <article class="proof">
+        <p class="tag">Bulk handling</p>
+        <h3>Pneumatic conveying systems</h3>
+        <p>Dry-bulk conveying and dust extraction for flour mills, aluminium foil and paper trim, wood-chip removal and abrasive materials — concept, technical drawings, operator instructions and commissioning.</p>
+      </article>
+      <article class="proof">
+        <p class="tag">Analysis</p>
+        <h3>FEA, calculation &amp; physical testing</h3>
+        <p>Hand calculation, spreadsheets, Finite Element Analysis and physical testing — selected to suit the complexity of the requirement and the performance parameters that must be proven.</p>
+      </article>
+      <article class="proof">
+        <p class="tag">Safety systems</p>
+        <h3>Seats, seatbelts &amp; anchorages</h3>
+        <p>Design and physical evaluation of seat, swivel-base, seatbelt and child-restraint anchorage frames — including stressed-seat systems and anchorage load paths for frontal and rearward collisions.</p>
+      </article>
+      <article class="proof">
+        <p class="tag">Documentation</p>
+        <h3>Drawings, QA &amp; reporting</h3>
+        <p>Manufacturing drawings, quality assurance documentation and engineering reports that summarise parameters, calculation and results — a durable reference for future personnel and product changes.</p>
+      </article>
+    </div>
+
+    <div class="cases reveal" id="cases">
+      <table>
+        <caption>Case files — work resolved by Thomas Engineers Limited</caption>
+        <thead><tr><th scope="col">Case</th><th scope="col">Project</th><th scope="col">Engineering involved</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>Seatbelt anchorage — fire engine</td><td>New seatbelt anchorage frame designed and fitted; LT400 vehicle certification required.</td></tr>
+          <tr><td>B</td><td>Knuckle boom crane — 8×4 truck</td><td>Medium-to-heavy capacity crane fitted to an 8×4 truck; LT400 certification required.</td></tr>
+          <tr><td>C</td><td>Wheelbase extension — 8×4 truck</td><td>Design and stages of a wheelbase extension; LT400 certification required.</td></tr>
+          <tr><td>D</td><td>Physical engineering evaluation</td><td>Evaluation of anchorage points for seats and seatbelts.</td></tr>
+          <tr><td>E</td><td>Seat swivel base</td><td>New swivel base designed for integral stressed seats.</td></tr>
+          <tr><td>F</td><td>Pneumatic conveying</td><td>Paper trim plant pneumatic conveying system.</td></tr>
+          <tr><td>G</td><td>Process engineering</td><td>Automotive aluminium heat-exchanger tube coating line.</td></tr>
+          <tr><td>H</td><td>Testing apparatus</td><td>Development of an in-house salt-spray equipment array.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow mono">Method</p>
+      <h2 class="big" style="margin-top:1rem">Concept to<br>commissioning.</h2>
+    </div>
+    <div class="steps reveal">
+      <article class="step"><p class="n">STEP / 01</p><h3>Brief &amp; research</h3><p>Performance requirements, standards, materials, operating conditions and user profiles — the parameters that define success.</p></article>
+      <article class="step"><p class="n">STEP / 02</p><h3>Concept</h3><p>Sketching for form, fit and function. Anticipated load paths are considered and quantified early, not discovered late.</p></article>
+      <article class="step"><p class="n">STEP / 03</p><h3>Engineering</h3><p>3-D modelling to establish key dimensions, then analysis and calculation — by hand, spreadsheet or Finite Element Analysis.</p></article>
+      <article class="step"><p class="n">STEP / 04</p><h3>Prototype &amp; test</h3><p>Samples for confirmation, use evaluation and testing, with jigs and fixtures where production demands them.</p></article>
+      <article class="step"><p class="n">STEP / 05</p><h3>Certify &amp; document</h3><p>Final manufacturing drawings, QA documentation, certification support and process commissioning.</p></article>
+    </div>
+    <p class="note reveal"><strong>Before you start:</strong> always consult a suitably qualified and appropriately appointed vehicle certifier before a project commences — space around components and assemblies is a vital consideration in system design, and all designs must conform to recognised local and international standards.</p>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section id="sectors">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow mono">Sectors / applications</p>
+      <h2 class="big" style="margin-top:1rem">Where the<br>work lands.</h2>
+    </div>
+    <div class="sectors reveal">
+      <article class="sector"><span>S—01</span><div><h3>Transport &amp; special-purpose vehicles</h3><p>Motorhomes, vans, disability vehicles, PSV, crane trucks and chassis work.</p></div></article>
+      <article class="sector"><span>S—02</span><div><h3>Automotive manufacturing</h3><p>Components, coating and paint processes, test equipment and QA systems.</p></div></article>
+      <article class="sector"><span>S—03</span><div><h3>Pharmaceutical &amp; animal health</h3><p>Liquids processing and filling, capsule assembly and process development.</p></div></article>
+      <article class="sector"><span>S—04</span><div><h3>Bulk materials &amp; milling</h3><p>Flour mills, wood-chip and dust removal, foil and paper trim conveying.</p></div></article>
+      <article class="sector"><span>S—05</span><div><h3>Chemical &amp; pesticide manufacture</h3><p>Mixing, dispensing, liquid and powder filling operations.</p></div></article>
+      <article class="sector"><span>S—06</span><div><h3>General manufacture</h3><p>Fabrication, press and moulding tooling, assembly systems, jigs and fixtures.</p></div></article>
+      <article class="sector"><span>S—07</span><div><h3>Product developers</h3><p>From research and concept through prototype to production documentation.</p></div></article>
+      <article class="sector"><span>S—08</span><div><h3>Vehicle buyers</h3><p>Pre-purchase evaluation of structural modifications, repairs and fitted equipment.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow mono">Enquiries</p>
+    <div class="contact-grid">
+      <div class="reveal">
+        <h2>Bring us the hard problem.</h2>
+        <p style="margin-top:1.4rem;max-width:30rem;font-size:1.1rem">A modification that needs certifying, a process that wastes energy or labour, a product that exists only as an idea — start with a conversation about the requirements.</p>
+        <div class="direct">
+          <span class="mono" style="font-size:.65rem;letter-spacing:.2em">Email</span>
+          <a href="mailto:info@thomasengineers.co.nz">info@thomasengineers.co.nz</a>
+          <span class="mono" style="font-size:.65rem;letter-spacing:.2em;margin-top:1rem">Phone</span>
+          <a href="tel:+6499485793">+64 9 948 5793</a>
+          <span class="mono" style="font-size:.65rem;letter-spacing:.2em;margin-top:1rem">Based</span>
+          <span style="font-weight:800">Auckland, New Zealand</span>
+        </div>
+      </div>
+      <form id="enquiry" class="reveal" novalidate>
+        <h3>Project enquiry — TE—ENQ</h3>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="org">Organisation</label>
+        <input id="org" name="org" type="text" autocomplete="organization">
+        <label for="type">Discipline</label>
+        <select id="type" name="type">
+          <option>Mechanical &amp; product design</option>
+          <option>Process engineering</option>
+          <option>Heavy vehicle engineering</option>
+          <option>Light vehicle / LVV certification</option>
+          <option>Disability adaptive controls</option>
+          <option>Vehicle purchase evaluation</option>
+          <option>Other / not sure yet</option>
+        </select>
+        <label for="msg">What are you trying to achieve?</label>
+        <textarea id="msg" name="msg" required placeholder="Vehicle / product / process, current stage, and what needs to be designed, tested or certified…"></textarea>
+        <button class="cta" type="submit">Send enquiry by email →</button>
+        <p class="form-note">Submitting opens your email app with the enquiry addressed to info@thomasengineers.co.nz — nothing is sent until you press send there.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>Thomas Engineers Limited</b><br>Auckland, New Zealand · Progress through innovation.</div>
+    <div>
+      <a href="mailto:info@thomasengineers.co.nz">info@thomasengineers.co.nz</a><br>
+      <a href="tel:+6499485793">+64 9 948 5793</a>
+    </div>
+    <div style="max-width:26rem">Details on this site are general information only and should not be used or implemented for any purpose without first consulting Thomas Engineers Limited to discuss the application.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:.12}):null;
+  document.querySelectorAll('.reveal').forEach(function(el){
+    if(io){io.observe(el);}else{el.classList.add('in');}
+  });
+  document.getElementById('enquiry').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var org=document.getElementById('org').value.trim();
+    var type=document.getElementById('type').value;
+    var msg=document.getElementById('msg').value.trim();
+    if(!name||!msg){alert('Please add your name and a short description of the project.');return;}
+    var subject='Project enquiry — '+type+(org?' — '+org:'');
+    var body='Kia ora Thomas Engineers,\n\n'+msg+'\n\nDiscipline: '+type+'\nName: '+name+(org?'\nOrganisation: '+org:'')+'\n';
+    window.location.href='mailto:info@thomasengineers.co.nz?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
